@@ -1,0 +1,22 @@
+{
+  "name": "local-mysql-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for a local MySQL database.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "local-mysql-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "smoke": "node ./scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "mysql2": "^3.14.3",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
